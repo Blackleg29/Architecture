@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+artifacts/
+data/private/
+.env
+*.blend
+*.fbx
+*.d5a
+*.d5
